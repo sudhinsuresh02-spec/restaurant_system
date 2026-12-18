@@ -1,3 +1,5 @@
+"""Order class for the restaurant system."""
+
 from menu import Menu
 
 

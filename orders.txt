@@ -14,3 +14,5 @@
 1,5,Soup,1
 1,5,Pizza,3
 1,5,Soup,1
+1,5,Pizza,3
+1,5,Soup,1
