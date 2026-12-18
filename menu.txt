@@ -1,0 +1,13 @@
+Pizza,12.0
+Pinsa Margherita,13.5
+Flammkuchen,11.0
+Wiener Schnitzel,18.5
+Kaesespaetzle,13.0
+Currywurst with Fries,9.5
+Burrata Salad,12.5
+Truffle Pasta,16.0
+Smash Burger,14.5
+Shakshuka,11.5
+Poke Bowl,14.0
+Apfelstrudel,6.5
+Tiramisu,7.0

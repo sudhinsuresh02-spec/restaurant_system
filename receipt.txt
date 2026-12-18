@@ -1,0 +1,4 @@
+Order 1 for table 5:
+Pizza x 3
+Soup x 1
+Total: 42.5 | Method: card | Paid: 50 | Change: 7.5
